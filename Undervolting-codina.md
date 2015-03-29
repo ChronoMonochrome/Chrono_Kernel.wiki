@@ -8,7 +8,7 @@ Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
 
 (CPU 400 MHz static, DDR 695 MHz, minimal display brightness): 
 
-(first current value is instant current, second - average)
+(first current value is instantaneous current, second - average)
 
 `a) varm=0x1a, vbbx=0xdb,  == -111 - -110 mA`
 
