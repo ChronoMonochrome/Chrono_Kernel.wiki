@@ -40,8 +40,8 @@ Used app: poweramp
 How values above were obtained? I've used my script for that(files curr and current should be placed in /system/xbin):
 
 Type in terminal emulator:
-`
-current > /sdcard/test_gpu300mhz_uv.txt`
+
+`current > /sdcard/test_gpu300mhz_uv.txt`
 
 
 After running Nenamark in few times(three times in my case), you can stop output by pressing vol.down + C. Then look for values in output file - small difference between instant and average current confirms better accuracy.
