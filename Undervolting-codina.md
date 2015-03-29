@@ -11,7 +11,9 @@ Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
 
 `
 1) varm=0x1a, vbbx=0xdb,  == -111 - -110 mA
+
 2) varm=0x10, vbbx=0xdb,  == -106 - -103 mA
+
 3) varm=0x10, vbbx=0x11,  == -101 - -98 mA`
 
 
@@ -21,6 +23,7 @@ Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
 
 `
 1) vape=0x26 -  -290 - -287 mA
+
 2) vape=0x1c -  -255 - -250 mA`
 
 3) third test, comparing various vbbx with minimum varm that it can handle and non-Uv preset.
@@ -31,7 +34,9 @@ Used app: poweramp
 
 `
 1) varm=0x0c, vbbx=0x11 -35 - -35 mA
+
 2) varm=0x05, vbbx=0xdb -36 - -35 mA
+
 3) varm=0x18, vbbx=0xdb -40 - -37 mA`
 
 
