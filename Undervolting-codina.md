@@ -45,4 +45,4 @@ Type in terminal emulator:
 
 
 After running Nenamark in few times(three times in my case), you can stop output by pressing vol.down + C. Then look for values in output file - small difference between instant and average current confirms better accuracy.
-Note that for using this script interfaces `/sys/kernel/abb-fg/instant_current and /sys/kernel/abb-fg/average_current` are needed, but you can use generic interfaces `/sys/devices/platform/ab8500-i2c.0/ab8500-fg,0/power_supply/ab8500_fg/current_now and ~/current_avg` can be used instead.
+Note that for using this script interfaces `/sys/kernel/abb-fg/instant_current and /sys/kernel/abb-fg/average_current` are needed, but you can use generic interfaces `/sys/devices/platform/ab8500-i2c.0/ab8500-fg.0/power_supply/ab8500_fg/current_now and ~/current_avg` can be used instead.
