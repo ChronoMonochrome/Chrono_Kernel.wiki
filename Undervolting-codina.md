@@ -16,7 +16,7 @@ Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
 3) varm=0x10, vbbx=0x11,  == -101 - -98 mA`
 
 
-2) Second test with GPU gave more interesting results([Nenamark](https://play.google.com/store/apps/details?id=se.nena.nenamark2) 
+2) Second test with GPU gave more interesting results([Nenamark](https://play.google.com/store/apps/details?id=se.nena.nenamark2))
 
  GPU 300 MHz, CPU 1200 MHz static @ varm=0x37, vbbx=0x8f, DDR 695 MHz, minimal display brightness and disabled sounds:
 
