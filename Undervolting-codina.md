@@ -10,11 +10,11 @@ Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
 (first current value is instant current, second - average)
 
 `
-1) varm=0x1a, vbbx=0xdb,  == -111 - -110 mA
+a) varm=0x1a, vbbx=0xdb,  == -111 - -110 mA`
 
-2) varm=0x10, vbbx=0xdb,  == -106 - -103 mA
+`b) varm=0x10, vbbx=0xdb,  == -106 - -103 mA`
 
-3) varm=0x10, vbbx=0x11,  == -101 - -98 mA`
+`c) varm=0x10, vbbx=0x11,  == -101 - -98 mA`
 
 
 2) Second test with GPU gave more interesting results([Nenamark](https://play.google.com/store/apps/details?id=se.nena.nenamark2))
@@ -22,9 +22,9 @@ Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
  GPU 300 MHz, CPU 1200 MHz static @ varm=0x37, vbbx=0x8f, DDR 695 MHz, minimal display brightness and disabled sounds:
 
 `
-1) vape=0x26 -  -290 - -287 mA
+a) vape=0x26 -  -290 - -287 mA`
 
-2) vape=0x1c -  -255 - -250 mA`
+`b) vape=0x1c -  -255 - -250 mA`
 
 3) third test, comparing various vbbx with minimum varm that it can handle and non-Uv preset.
 
@@ -33,11 +33,11 @@ Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
 Used app: poweramp
 
 `
-1) varm=0x0c, vbbx=0x11 -35 - -35 mA
+a) varm=0x0c, vbbx=0x11 -35 - -35 mA`
 
-2) varm=0x05, vbbx=0xdb -36 - -35 mA
+`b) varm=0x05, vbbx=0xdb -36 - -35 mA`
 
-3) varm=0x18, vbbx=0xdb -40 - -37 mA`
+`c) varm=0x18, vbbx=0xdb -40 - -37 mA`
 
 
 How values above were obtained? I've used my script for that(files curr and current should be placed in /system/xbin):
