@@ -39,6 +39,7 @@ Used app: poweramp
 
 How values above were obtained? I've used my script for that(files curr and current should be placed in /system/xbin):
 
+Type in terminal emulator:
 `
 current > /sdcard/test_gpu300mhz_uv.txt`
 
