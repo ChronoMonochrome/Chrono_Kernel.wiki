@@ -1,7 +1,6 @@
 Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
 
 
-# Scripts:
 [Scripts](http://forum.xda-developers.com/attachment.php?attachmentid=3233670&d=1427572354)
 
 
