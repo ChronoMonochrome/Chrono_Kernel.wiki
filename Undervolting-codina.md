@@ -9,8 +9,7 @@ Just comparizon of power consumtion between uVed and non-uVed CPU/GPU presets.
 (CPU 400 MHz static, DDR 695 MHz, minimal display brightness): 
 (first current value is instant current, second - average)
 
-`
-a) varm=0x1a, vbbx=0xdb,  == -111 - -110 mA`
+`a) varm=0x1a, vbbx=0xdb,  == -111 - -110 mA`
 
 `b) varm=0x10, vbbx=0xdb,  == -106 - -103 mA`
 
@@ -21,8 +20,7 @@ a) varm=0x1a, vbbx=0xdb,  == -111 - -110 mA`
 
  GPU 300 MHz, CPU 1200 MHz static @ varm=0x37, vbbx=0x8f, DDR 695 MHz, minimal display brightness and disabled sounds:
 
-`
-a) vape=0x26 -  -290 - -287 mA`
+`a) vape=0x26 -  -290 - -287 mA`
 
 `b) vape=0x1c -  -255 - -250 mA`
 
@@ -32,8 +30,7 @@ a) vape=0x26 -  -290 - -287 mA`
 
 Used app: poweramp
 
-`
-a) varm=0x0c, vbbx=0x11 -35 - -35 mA`
+`a) varm=0x0c, vbbx=0x11 -35 - -35 mA`
 
 `b) varm=0x05, vbbx=0xdb -36 - -35 mA`
 
